@@ -1,7 +1,7 @@
 {
   "ui": "https://airplane-parties-oakland-lan.trycloudflare.com",
   "api": "https://logic-author-grove-vienna.trycloudflare.com",
-  "updated": "2026-12-02T04:25:41Z",
-  "source": "uml-generation-pipeline Action on Link.md push",
-  "note": "Quick-tunnel URLs rotate when cloudflared restarts. Auto-synced from Link.md."
+  "updated": "2026-12-02T17:53:54Z",
+  "source": "github-actions sync from dipak5501/uml-generation-pipeline Link.md",
+  "note": "Quick-tunnel URLs rotate when cloudflared restarts. Auto-synced by .github/workflows/sync-thesis-url.yml."
 }
