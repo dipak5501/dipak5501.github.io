@@ -1,7 +1,7 @@
 {
-  "ui": "https://chester-customs-reed-sample.trycloudflare.com",
-  "api": "https://name-arts-myers-ability.trycloudflare.com",
-  "updated": "2026-12-04T09:58:33Z",
-  "source": "github-actions sync from dipak5501/uml-generation-pipeline Link.md",
-  "note": "Quick-tunnel URLs rotate when cloudflared restarts. Auto-synced by .github/workflows/sync-thesis-url.yml."
+  "ui": "https://decided-neighborhood-contemporary-senate.trycloudflare.com",
+  "api": "https://cargo-plates-card-contests.trycloudflare.com",
+  "updated": "2026-12-04T10:05:57Z",
+  "source": "uml-generation-pipeline Action on Link.md push",
+  "note": "Quick-tunnel URLs rotate when cloudflared restarts. Auto-synced from Link.md."
 }
