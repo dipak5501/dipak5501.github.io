@@ -1,7 +1,7 @@
 {
   "ui": "https://chairs-providing-containers-josh.trycloudflare.com",
   "api": "https://positive-apr-investments-defines.trycloudflare.com",
-  "updated": "2026-12-04T10:12:28Z",
-  "source": "github-actions sync from dipak5501/uml-generation-pipeline Link.md",
-  "note": "Quick-tunnel URLs rotate when cloudflared restarts. Auto-synced by .github/workflows/sync-thesis-url.yml."
+  "updated": "2026-12-04T10:12:30Z",
+  "source": "uml-generation-pipeline Action on Link.md push",
+  "note": "Quick-tunnel URLs rotate when cloudflared restarts. Auto-synced from Link.md."
 }
