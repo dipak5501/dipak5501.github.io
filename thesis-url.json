@@ -1,7 +1,7 @@
 {
-  "ui": "https://congressional-philadelphia-focused-soma.trycloudflare.com",
+  "ui": "https://ranch-eastern-cap-teenage.trycloudflare.com",
   "api": "https://positive-apr-investments-defines.trycloudflare.com",
-  "updated": "2026-12-04T11:17:46Z",
+  "updated": "2026-12-04T12:08:51Z",
   "source": "uml-generation-pipeline Action on Link.md push",
   "note": "Quick-tunnel URLs rotate when cloudflared restarts. Auto-synced from Link.md."
 }
