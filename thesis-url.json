@@ -1,7 +1,7 @@
 {
   "ui": "https://launch-generic-pat-metres.trycloudflare.com",
   "api": "https://pad-distributions-four-cutting.trycloudflare.com",
-  "updated": "2026-12-15T22:23:11Z",
-  "source": "uml-generation-pipeline Action on Link.md push",
-  "note": "Quick-tunnel URLs rotate when cloudflared restarts. Auto-synced from Link.md."
+  "updated": "2026-12-15T22:23:29Z",
+  "source": "github-actions sync from dipak5501/uml-generation-pipeline Link.md",
+  "note": "Quick-tunnel URLs rotate when cloudflared restarts. Auto-synced by .github/workflows/sync-thesis-url.yml."
 }
