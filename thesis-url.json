@@ -1,7 +1,7 @@
 {
-  "ui": "https://verified-accordance-emerald-extras.trycloudflare.com",
-  "api": "https://fort-humanities-second-regulations.trycloudflare.com",
-  "updated": "2026-12-15T22:21:26Z",
-  "source": "github-actions sync from dipak5501/uml-generation-pipeline Link.md",
-  "note": "Quick-tunnel URLs rotate when cloudflared restarts. Auto-synced by .github/workflows/sync-thesis-url.yml."
+  "ui": "https://wto-servers-commissioners-creek.trycloudflare.com",
+  "api": "https://narrow-star-occupational-naturals.trycloudflare.com",
+  "updated": "2026-12-15T22:21:52Z",
+  "source": "uml-generation-pipeline Action on Link.md push",
+  "note": "Quick-tunnel URLs rotate when cloudflared restarts. Auto-synced from Link.md."
 }
