@@ -1,7 +1,7 @@
 {
   "ui": "https://walked-accounts-cause-fort.trycloudflare.com",
   "api": "https://kevin-dollar-magazine-survive.trycloudflare.com",
-  "updated": "2026-12-24T12:10:27Z",
-  "source": "uml-generation-pipeline Action on Link.md push",
-  "note": "Quick-tunnel URLs rotate when cloudflared restarts. Auto-synced from Link.md."
+  "updated": "2026-12-24T12:10:39Z",
+  "source": "github-actions sync from dipak5501/uml-generation-pipeline Link.md",
+  "note": "Quick-tunnel URLs rotate when cloudflared restarts. Auto-synced by .github/workflows/sync-thesis-url.yml."
 }
