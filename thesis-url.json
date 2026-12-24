@@ -1,7 +1,7 @@
 {
   "ui": "https://brokers-closest-arthritis-cattle.trycloudflare.com",
   "api": "https://teaching-zoning-arise-treasury.trycloudflare.com",
-  "updated": "2026-12-24T12:09:46Z",
-  "source": "uml-generation-pipeline Action on Link.md push",
-  "note": "Quick-tunnel URLs rotate when cloudflared restarts. Auto-synced from Link.md."
+  "updated": "2026-12-24T12:09:58Z",
+  "source": "github-actions sync from dipak5501/uml-generation-pipeline Link.md",
+  "note": "Quick-tunnel URLs rotate when cloudflared restarts. Auto-synced by .github/workflows/sync-thesis-url.yml."
 }
