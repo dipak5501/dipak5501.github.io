@@ -1,7 +1,7 @@
 {
   "ui": "https://visual-istanbul-mechanism-financial.trycloudflare.com",
   "api": "https://recipients-dropped-bat-thumb.trycloudflare.com",
-  "updated": "2026-12-30T21:55:59Z",
-  "source": "uml-generation-pipeline Action on Link.md push",
-  "note": "Quick-tunnel URLs rotate when cloudflared restarts. Auto-synced from Link.md."
+  "updated": "2026-12-30T21:56:12Z",
+  "source": "github-actions sync from dipak5501/uml-generation-pipeline Link.md",
+  "note": "Quick-tunnel URLs rotate when cloudflared restarts. Auto-synced by .github/workflows/sync-thesis-url.yml."
 }
