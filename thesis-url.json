@@ -1,7 +1,7 @@
 {
-  "ui": "https://raising-date-relationships-pediatric.trycloudflare.com",
-  "api": "https://compromise-hopkins-recognized-appliances.trycloudflare.com",
-  "updated": "2026-12-30T20:53:03Z",
-  "source": "uml-generation-pipeline Action on Link.md push",
-  "note": "Quick-tunnel URLs rotate when cloudflared restarts. Auto-synced from Link.md."
+  "ui": "https://traveling-competent-cartridge-convenient.trycloudflare.com",
+  "api": "",
+  "updated": "2026-12-30T20:53:33Z",
+  "source": "github-actions sync from dipak5501/uml-generation-pipeline Link.md",
+  "note": "Quick-tunnel URLs rotate when cloudflared restarts. Auto-synced by .github/workflows/sync-thesis-url.yml."
 }
