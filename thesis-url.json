@@ -1,7 +1,7 @@
 {
   "ui": "https://reactions-secretary-beginning-husband.trycloudflare.com",
   "api": "https://tackle-flight-solar-visited.trycloudflare.com",
-  "updated": "2026-12-30T14:31:35Z",
-  "source": "uml-generation-pipeline Action on Link.md push",
-  "note": "Quick-tunnel URLs rotate when cloudflared restarts. Auto-synced from Link.md."
+  "updated": "2026-12-30T14:32:03Z",
+  "source": "github-actions sync from dipak5501/uml-generation-pipeline Link.md",
+  "note": "Quick-tunnel URLs rotate when cloudflared restarts. Auto-synced by .github/workflows/sync-thesis-url.yml."
 }
