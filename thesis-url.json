@@ -1,7 +1,7 @@
 {
   "ui": "https://assumption-controversial-indoor-cir.trycloudflare.com",
   "api": "https://undo-futures-followed-significance.trycloudflare.com",
-  "updated": "2026-12-30T21:57:19Z",
-  "source": "uml-generation-pipeline Action on Link.md push",
-  "note": "Quick-tunnel URLs rotate when cloudflared restarts. Auto-synced from Link.md."
+  "updated": "2026-12-30T21:57:33Z",
+  "source": "github-actions sync from dipak5501/uml-generation-pipeline Link.md",
+  "note": "Quick-tunnel URLs rotate when cloudflared restarts. Auto-synced by .github/workflows/sync-thesis-url.yml."
 }
