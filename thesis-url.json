@@ -1,7 +1,7 @@
 {
   "ui": "https://better-deemed-ware-disclose.trycloudflare.com",
   "api": "https://papua-forest-tampa-drivers.trycloudflare.com",
-  "updated": "2026-12-30T14:29:24Z",
-  "source": "uml-generation-pipeline Action on Link.md push",
-  "note": "Quick-tunnel URLs rotate when cloudflared restarts. Auto-synced from Link.md."
+  "updated": "2026-12-30T14:29:37Z",
+  "source": "github-actions sync from dipak5501/uml-generation-pipeline Link.md",
+  "note": "Quick-tunnel URLs rotate when cloudflared restarts. Auto-synced by .github/workflows/sync-thesis-url.yml."
 }
