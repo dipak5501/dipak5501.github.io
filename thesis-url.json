@@ -1,7 +1,7 @@
 {
   "ui": "https://patients-allow-jaguar-approximately.trycloudflare.com",
   "api": "https://brown-regional-arrived-calgary.trycloudflare.com",
-  "updated": "2026-12-31T00:04:18Z",
-  "source": "uml-generation-pipeline Action on Link.md push",
-  "note": "Quick-tunnel URLs rotate when cloudflared restarts. Auto-synced from Link.md."
+  "updated": "2026-12-31T00:04:29Z",
+  "source": "github-actions sync from dipak5501/uml-generation-pipeline Link.md",
+  "note": "Quick-tunnel URLs rotate when cloudflared restarts. Auto-synced by .github/workflows/sync-thesis-url.yml."
 }
